@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_58534fb85756514c01094cc59250c368 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+     <h3 style="
+         position: fixed; 
+         top: 10px; 
+         left: 50px; 
+         width: 400px;
+         background-color: rgba(255, 255, 255, 0.8);
+         padding: 10px;
+         border-radius: 5px;
+         box-shadow: 0 0 5px rgba(0,0,0,0.2);
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         z-index: 1000;
+     ">
+         Morocco Social Media Sentiment Analysis
+     </h3>
+    
+            <div class="folium-map" id="map_58534fb85756514c01094cc59250c368" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_58534fb85756514c01094cc59250c368 = L.map(
+                "map_58534fb85756514c01094cc59250c368",
+                {
+                    center: [31.7917, -7.0926],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_98a1ed2c043fae093b76c6ca12596a64 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "Styled Map Data",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_98a1ed2c043fae093b76c6ca12596a64.addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+            var circle_marker_4399a993f8b123ae4f779262ebbc55c9 = L.circleMarker(
+                [31.6295, -7.9811],
+                {"bubblingMouseEvents": true, "color": "#00f300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00f300", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.45, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_e0625f747759c9efd1fa5f9f49c43580 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f71c0b1244b3b683e72e7661e749533e = $(`<div id="html_f71c0b1244b3b683e72e7661e749533e" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Marrakech</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">23</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 18</span>                 <span style="color: #7f8c8d;">Neutral: 0</span>                 <span style="color: #e74c3c;">Negative: 5</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         56.5%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 78.26086956521738%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_e0625f747759c9efd1fa5f9f49c43580.setContent(html_f71c0b1244b3b683e72e7661e749533e);
+            
+        
+
+        circle_marker_4399a993f8b123ae4f779262ebbc55c9.bindPopup(popup_e0625f747759c9efd1fa5f9f49c43580)
+        ;
+
+        
+    
+    
+            var circle_marker_874900d9e269d9b4bf62ad7194bc7064 = L.circleMarker(
+                [34.0331, -5.0],
+                {"bubblingMouseEvents": true, "color": "#00fa00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00fa00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 24.5, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_958a54e7bbcb2ade0754cc7476b95a0a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c9a4b4ab50211b25703cfc832bde1579 = $(`<div id="html_c9a4b4ab50211b25703cfc832bde1579" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Fes</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">110</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 100</span>                 <span style="color: #7f8c8d;">Neutral: 1</span>                 <span style="color: #e74c3c;">Negative: 9</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         82.7%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 91.36363636363636%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_958a54e7bbcb2ade0754cc7476b95a0a.setContent(html_c9a4b4ab50211b25703cfc832bde1579);
+            
+        
+
+        circle_marker_874900d9e269d9b4bf62ad7194bc7064.bindPopup(popup_958a54e7bbcb2ade0754cc7476b95a0a)
+        ;
+
+        
+    
+    
+            var circle_marker_9a3a03bc1a4898e1ca385dcb277b9615 = L.circleMarker(
+                [35.1687, -5.2637],
+                {"bubblingMouseEvents": true, "color": "#00fa00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00fa00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_5a6ccda4834de56b73a32982ee5725f1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3e47c98d3c1e73bc42f8a5c702dcc2db = $(`<div id="html_3e47c98d3c1e73bc42f8a5c702dcc2db" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Chefchaouen</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">139</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 128</span>                 <span style="color: #7f8c8d;">Neutral: 0</span>                 <span style="color: #e74c3c;">Negative: 11</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         84.2%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 92.08633093525181%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_5a6ccda4834de56b73a32982ee5725f1.setContent(html_3e47c98d3c1e73bc42f8a5c702dcc2db);
+            
+        
+
+        circle_marker_9a3a03bc1a4898e1ca385dcb277b9615.bindPopup(popup_5a6ccda4834de56b73a32982ee5725f1)
+        ;
+
+        
+    
+    
+            var circle_marker_536b160dfd2f2819f5c5127e4c36ace6 = L.circleMarker(
+                [33.5731, -7.5898],
+                {"bubblingMouseEvents": true, "color": "#00f800", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00f800", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.35, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_59034bc50790ae51381ccf815a8b7089 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_668f04b979516d4f5f929848723fb1e5 = $(`<div id="html_668f04b979516d4f5f929848723fb1e5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Casablanca</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">9</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 7</span>                 <span style="color: #7f8c8d;">Neutral: 1</span>                 <span style="color: #e74c3c;">Negative: 1</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         66.7%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 83.33333333333333%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_59034bc50790ae51381ccf815a8b7089.setContent(html_668f04b979516d4f5f929848723fb1e5);
+            
+        
+
+        circle_marker_536b160dfd2f2819f5c5127e4c36ace6.bindPopup(popup_59034bc50790ae51381ccf815a8b7089)
+        ;
+
+        
+    
+    
+            var circle_marker_4e2163fc951d2722ddd67ffd6a98f262 = L.circleMarker(
+                [35.7595, -5.8339],
+                {"bubblingMouseEvents": true, "color": "#00fa00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00fa00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 23.45, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_d546406fdf3f899061553fbfe91e91eb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cde43c92a6a1b9da5d324b0271ed69bf = $(`<div id="html_cde43c92a6a1b9da5d324b0271ed69bf" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Tangier</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">103</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 93</span>                 <span style="color: #7f8c8d;">Neutral: 2</span>                 <span style="color: #e74c3c;">Negative: 8</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         82.5%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 91.2621359223301%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_d546406fdf3f899061553fbfe91e91eb.setContent(html_cde43c92a6a1b9da5d324b0271ed69bf);
+            
+        
+
+        circle_marker_4e2163fc951d2722ddd67ffd6a98f262.bindPopup(popup_d546406fdf3f899061553fbfe91e91eb)
+        ;
+
+        
+    
+    
+            var circle_marker_9e33bba789191b4bee24e7ad9dc1d493 = L.circleMarker(
+                [30.4278, -9.5981],
+                {"bubblingMouseEvents": true, "color": "#00f500", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00f500", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.25, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_6fb7f757b060e007c70163e6c0d1171b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4006cf475f4452019bba95644164b148 = $(`<div id="html_4006cf475f4452019bba95644164b148" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Agadir</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">55</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 44</span>                 <span style="color: #7f8c8d;">Neutral: 2</span>                 <span style="color: #e74c3c;">Negative: 9</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         63.6%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 81.81818181818181%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_6fb7f757b060e007c70163e6c0d1171b.setContent(html_4006cf475f4452019bba95644164b148);
+            
+        
+
+        circle_marker_9e33bba789191b4bee24e7ad9dc1d493.bindPopup(popup_6fb7f757b060e007c70163e6c0d1171b)
+        ;
+
+        
+    
+    
+            var circle_marker_bcd130e0b3938533d099945982c9d30b = L.circleMarker(
+                [34.0209, -6.8417],
+                {"bubblingMouseEvents": true, "color": "#00f400", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00f400", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_3c2f65b8e0dfadae6d6586621fdc7f41 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7d19a6f533a5ecfe777728f01f820816 = $(`<div id="html_7d19a6f533a5ecfe777728f01f820816" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Rabat</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">131</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 104</span>                 <span style="color: #7f8c8d;">Neutral: 2</span>                 <span style="color: #e74c3c;">Negative: 25</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         60.3%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 80.1526717557252%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_3c2f65b8e0dfadae6d6586621fdc7f41.setContent(html_7d19a6f533a5ecfe777728f01f820816);
+            
+        
+
+        circle_marker_bcd130e0b3938533d099945982c9d30b.bindPopup(popup_3c2f65b8e0dfadae6d6586621fdc7f41)
+        ;
+
+        
+    
+    
+            var circle_marker_a5a9809e60b603fbdd885f1b89ad8f8a = L.circleMarker(
+                [23.684, -15.9582],
+                {"bubblingMouseEvents": true, "color": "#00fa00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00fa00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 25, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_9762c293173d0c63b3104fc896d73ec4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c86122d9314ad6436390f518d5bb60cf = $(`<div id="html_c86122d9314ad6436390f518d5bb60cf" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Dakhla</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">143</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 130</span>                 <span style="color: #7f8c8d;">Neutral: 2</span>                 <span style="color: #e74c3c;">Negative: 11</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         83.2%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 91.6083916083916%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_9762c293173d0c63b3104fc896d73ec4.setContent(html_c86122d9314ad6436390f518d5bb60cf);
+            
+        
+
+        circle_marker_a5a9809e60b603fbdd885f1b89ad8f8a.bindPopup(popup_9762c293173d0c63b3104fc896d73ec4)
+        ;
+
+        
+    
+    
+            var circle_marker_cbb1066da6bf65c2836c3e436969ccaf = L.circleMarker(
+                [27.1269, -13.2034],
+                {"bubblingMouseEvents": true, "color": "#00fe00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00fe00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18.799999999999997, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_a39b2fe1fd0dd08ae9ea728d80389dbc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4a780b2c8b973c13d6757a755dca69ec = $(`<div id="html_4a780b2c8b973c13d6757a755dca69ec" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Laayoune</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">72</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 70</span>                 <span style="color: #7f8c8d;">Neutral: 1</span>                 <span style="color: #e74c3c;">Negative: 1</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         95.8%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 97.91666666666667%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_a39b2fe1fd0dd08ae9ea728d80389dbc.setContent(html_4a780b2c8b973c13d6757a755dca69ec);
+            
+        
+
+        circle_marker_cbb1066da6bf65c2836c3e436969ccaf.bindPopup(popup_a39b2fe1fd0dd08ae9ea728d80389dbc)
+        ;
+
+        
+    
+    
+            var circle_marker_f4fc3974b03ee59fcdbeaffa04b920ea = L.circleMarker(
+                [31.5085, -9.7599],
+                {"bubblingMouseEvents": true, "color": "#00ff00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00ff00", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.15, "stroke": true, "weight": 1.5}
+            ).addTo(map_58534fb85756514c01094cc59250c368);
+        
+    
+        var popup_bb68192e3a08f2a7a1915c07f7dc01a1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_158b6b3008cf07f952596ee48f6414f6 = $(`<div id="html_158b6b3008cf07f952596ee48f6414f6" style="width: 100.0%; height: 100.0%;">     <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; width: 220px;">         <div style="background-color: #2c3e50; color: white; padding: 8px; border-radius: 5px 5px 0 0;">             <strong>Essaouira</strong>         </div>         <div style="padding: 10px; background-color: #f8f9fa; border-radius: 0 0 5px 5px;">             <div style="margin-bottom: 8px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Total Posts:</span>                     <span style="font-weight: bold;">1</span>                 </div>                 <div style="height: 4px; background: #e0e0e0; border-radius: 2px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: #3498db;"></div>                 </div>             </div>                          <div style="display: flex; justify-content: space-between; margin: 8px 0;">                 <span style="color: #27ae60;">Positive: 1</span>                 <span style="color: #7f8c8d;">Neutral: 0</span>                 <span style="color: #e74c3c;">Negative: 0</span>             </div>                          <div style="margin-top: 12px;">                 <div style="display: flex; justify-content: space-between; margin-bottom: 3px;">                     <span>Sentiment Score:</span>                     <span style="font-weight: bold; color: #27ae60">                         100.0%                     </span>                 </div>                 <div style="height: 6px; background: #e0e0e0; border-radius: 3px; overflow: hidden;">                     <div style="height: 100%; width: 100%; background: linear-gradient(90deg, #27ae60, #2ecc71);"></div>                 </div>             </div>         </div>     </div>     </div>`)[0];
+                popup_bb68192e3a08f2a7a1915c07f7dc01a1.setContent(html_158b6b3008cf07f952596ee48f6414f6);
+            
+        
+
+        circle_marker_f4fc3974b03ee59fcdbeaffa04b920ea.bindPopup(popup_bb68192e3a08f2a7a1915c07f7dc01a1)
+        ;
+
+        
+    
+</script>
+</html>
