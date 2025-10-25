@@ -1,93 +1,83 @@
-Technologies utilisées
+🌍 Études Reddit – Tourisme & IA au Maroc
 
-Langage : Python 3
+Ce dépôt contient 2 projets basés sur les discussions Reddit au Maroc :
 
-Base de données : MongoDB (NoSQL)
+Tourisme Marocain 🏖️
 
-API : Reddit (via PRAW – Python Reddit API Wrapper)
+IA & Business 🤖💼
 
-Analyse de texte : NLTK, VADER pour l’analyse de sentiment
+🛠️ Technologies utilisées
 
-Visualisation : Matplotlib, Seaborn, Folium pour cartes interactives
+Langage : Python 3 🐍
 
-Autres : Langdetect et Translator pour l’homogénéisation linguistique
+Base de données : MongoDB 🗄️
 
-Projet 1 – Tourisme Marocain
-Objectifs
+API : Reddit (PRAW) 🔗
 
-Collecter les publications Reddit mentionnant des villes marocaines.
+Analyse de texte : NLTK, VADER 📊
 
-Analyser les sentiments exprimés (positifs, neutres, négatifs).
+Visualisation : Matplotlib, Seaborn, Folium 🗺️
 
-Identifier les villes les plus discutées et les subreddits les plus actifs.
+1️⃣ Projet Tourisme Marocain 🏖️
+Objectifs 🎯
 
-Visualiser les résultats via graphiques et cartes interactives.
+Collecter les posts Reddit sur les villes marocaines
 
-Méthodologie
+Analyser les sentiments (positif 👍, neutre 😐, négatif 👎)
 
-Collecte des données : Recherche par mots-clés multilingues dans les subreddits liés au voyage (r/travel, r/Morocco, etc.).
+Identifier les villes les plus populaires et les subreddits les plus actifs
 
-Stockage : Insertion dans MongoDB sous forme de documents JSON.
+Créer des graphiques et une carte interactive
 
-Prétraitement : Traduction automatique vers l’anglais pour uniformiser les textes.
+Méthodologie 📝
 
-Analyse de sentiment : Utilisation de VADER pour classifier les publications.
+Recherche par mots-clés dans les subreddits liés au voyage
 
-Agrégation et visualisation : Analyse par ville, fréquence des requêtes et auteurs les plus influents. Carte interactive des sentiments par ville.
+Stockage dans MongoDB
 
-Résultats clés
+Traduction automatique pour uniformiser les textes
 
-Villes les plus mentionnées : Marrakech (528 mentions), Essaouira (220), Casablanca (197).
+Analyse de sentiment avec VADER
 
-Subreddits dominants : r/travel avec 172 publications, score moyen 78.5.
+Visualisation : graphiques et carte interactive
 
-Sentiments : 90% des publications positives, 1% neutres, 9% négatives.
+Résultats clés 📌
 
-Auteurs les plus influents : Classement basé sur le score moyen et le nombre de publications.
+Villes les plus mentionnées : Marrakech (528), Essaouira (220), Casablanca (197)
 
-Carte interactive : Visualisation du sentiment par ville avec code couleur (vert = positif, rouge = négatif) et taille proportionnelle au volume de posts.
+Subreddits dominants : r/travel (172 posts)
 
-Précision et observations
+Sentiments : 90% positif 👍, 1% neutre 😐, 9% négatif 👎
 
-L’analyse de sentiment est fiable pour capturer la tonalité générale des discussions, mais peut être sensible aux textes courts ou ironiques.
+Carte interactive : Vert = positif, Rouge = négatif, taille = volume de posts
 
-La collecte multilingue et la traduction automatique ont permis d’uniformiser les données pour une meilleure analyse globale.
+2️⃣ Projet IA & Business 🤖💼
+Objectifs 🎯
 
-Projet 2 – IA et Business au Maroc
-Objectifs
+Étudier les posts sur l’IA et le business au Maroc
 
-Étudier les discussions Reddit sur l’IA et son impact sur les affaires au Maroc.
+Identifier les thématiques principales
 
-Identifier les thématiques principales (topics) et les tendances.
+Analyser les sentiments et tendances
 
-Réaliser une analyse de sentiment sur les publications.
+Méthodologie 📝
 
-Présenter des visualisations synthétiques des tendances et scores moyens par subreddit.
+Collecte des posts avec mots-clés liés à l’IA et business
 
-Méthodologie
+Stockage et nettoyage des données dans MongoDB
 
-Collecte des données : Sélection de subreddits pertinents et extraction par mots-clés liés à l’IA, business et digitalisation.
+Traduction automatique pour uniformiser
 
-Stockage : Insertion dans MongoDB pour traitement et agrégation.
+Analyse de sentiment et extraction des topics principaux
 
-Prétraitement : Nettoyage des textes, normalisation et traduction automatique en anglais.
+Visualisation des tendances et scores
 
-Analyse exploratoire : Distribution des langues, fréquence des requêtes et score moyen par subreddit.
+Résultats clés 📌
 
-Analyse de sentiment et thématiques : Classification VADER et extraction des topics les plus mentionnés.
+Subreddits actifs : r/artificial, r/MachineLearning
 
-Résultats clés
+Sentiments : 85% positif 👍, 10% neutre 😐, 5% négatif 👎
 
-Subreddits les plus actifs : r/artificial, r/MachineLearning, avec un score moyen élevé par publication.
+Top thématiques : Digitalisation, adoption IA, opportunités économiques, défis tech
 
-Sentiments globaux : Majorité de publications positives (>85%), neutres (10%), négatives (5%).
-
-Top thématiques : Digitalisation, adoption de l’IA dans les entreprises, opportunités économiques, défis technologiques.
-
-Score moyen par requête : Permet de prioriser les sujets les plus discutés et impactants.
-
-Précision et observations
-
-L’analyse capture correctement les tendances générales et opinions des utilisateurs.
-
-Les résultats sont représentatifs mais dépendent de l’échantillon Reddit et de la fréquence de publication sur ces thématiques.
+Score moyen par topic : permet de prioriser les sujets importants
